@@ -1,0 +1,1 @@
+import{r as s,c as t,o as e,F as n,d as o,t as l}from"./index-Cs_J84fZ.js";const d={__name:"vue-for",setup(c){const a=s([{id:0,text:"채소"},{id:1,text:"치즈"},{id:2,text:"사람들이 먹어야 하는 그 밖의 것들"}]);return(i,u)=>(e(),t("ol",null,[(e(!0),t(n,null,o(a.value,r=>(e(),t("li",{key:r.id},l(r.text),1))),128))]))}};export{d as default};
